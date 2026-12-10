@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-10T22:16:38+09:00",
+ "updated": "2026-12-11T08:19:41+09:00",
  "prices": {
   "005930": {
    "name": "삼성전자",
-   "price": 186700,
-   "change": 2.36
+   "price": 186900,
+   "change": 0.0
   },
   "000660": {
    "name": "SK하이닉스",
-   "price": 1253000,
-   "change": 1.95
+   "price": 1268000,
+   "change": 0.0
   },
   "FX_USDKRW": {
    "name": "달러(USD)",
-   "price": 1322.0,
-   "change": 0.19
+   "price": 1332.5,
+   "change": 0.99
   }
  }
 }
